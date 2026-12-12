@@ -39,7 +39,10 @@ for (const item of result.output) {
     throw Error('Unexpected service dependency in ' + name);
   }
   await mkdir(join(output, 'assets'), { recursive: true });
-  await writeFile(join(output, name), data);
+  const page = name === 'index.html' ? data
+    .replace('</title>', '</title>\n    <link rel="stylesheet" href="./install/entry.css">')
+    .replace('    <div id="root">', '    <a class="apk-entry" href="./install/">화면을 잠그고 달리려면 <b>Android 앱 설치 →</b></a>\n    <div id="root">') : data;
+  await writeFile(join(output, name), page);
 }
 const licenses = [];
 for (const pkg of ['react', 'react-dom', 'scheduler', 'lucide-react', 'date-fns', 'leaflet', 'tailwindcss']) {

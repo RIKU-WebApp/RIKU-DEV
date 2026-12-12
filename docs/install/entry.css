@@ -1,0 +1,15 @@
+.apk-entry {
+  background: #124531;
+  color: white;
+  min-height: 46px;
+  padding: 10px 12px;
+  font: 14px/1.5 "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  justify-content: center;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 10px;
+  text-decoration: none;
+}
+.apk-entry b { color: #c5fa70; }
+body:has(.gps-tracking, .gps-list, .gps-erase) .apk-entry { display:none; }

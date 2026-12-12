@@ -1,6 +1,10 @@
 # RIKU DEV
 
-[GPS 러닝 시험 화면 열기](https://riku-webapp.github.io/RIKU-DEV/)
+[GPS 러닝 시험 화면 열기](https://riku-webapp.github.io/RIKU-DEV/) / [Android 설치 안내](https://riku-webapp.github.io/RIKU-DEV/install/)
+
+Android 시험판은 휴대폰 안에서 위치를 기록합니다. 측정 중에 화면을 잠갔다가 다시 열어 기록을 확인해 주세요. 앱을 강제 종료하거나 최근 앱에서 지우면 기록이 중단될 수 있습니다. 회원 로그인과 계정 업로드는 제외했습니다. 앱과 웹에서는 각각 별도로 기록을 보관합니다. APK 파일의 SHA-256은 설치 안내에서 확인하세요.
+
+## 설치 없이 웹으로 시험하기
 
 개인 휴대폰에서 Safari 또는 Chrome으로 열어 주세요. 로그인과 회원 서버 연결이 없는 독립 화면입니다. 이 브라우저에서 누구나 저장된 시험 기록을 볼 수 있습니다. 공용 기기를 피하고 테스트가 끝나면 내 기록에서 삭제해 주세요.
 
