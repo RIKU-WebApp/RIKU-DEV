@@ -3,7 +3,7 @@ import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { resolve, join } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 
-const expected = 'dde35591995ea23557aed235cf162bc765ae398e';
+const expected = 'd2ce83626b9161728a45539fbf98af3351ef8174';
 const source = resolve(process.argv[2] || '../RIKU-FE');
 const output = fileURLToPath(new URL('./docs/', import.meta.url));
 const git = (...args) => execFileSync('git', ['-C', source, ...args], { encoding: 'utf8' }).trim();
